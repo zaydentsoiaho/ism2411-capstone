@@ -12,4 +12,4 @@ Watch My Capstone Presentation: https://youtu.be/xXOrqdpR1Js
 
 ## Report
 
-[Read my capstone report](Zayden_Tsoiaho_Capstone_Report.pdf)
+[![Capstone video](https://img.youtube.com/vi/xXOrqdpR1Js/0.jpg)](https://www.youtube.com/watch?v=xXOrqdpR1Js)
